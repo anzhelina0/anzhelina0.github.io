@@ -127,7 +127,7 @@ h2 { font: 600 clamp(42px, 5vw, 62px)/1.08 "Manrope", sans-serif; letter-spacing
 
  .report-frame {
   width: 100%;
-  aspect-ratio: 960 / 596;
+  aspect-ratio: 1476 / 643;
   min-height: 0;
   overflow: hidden;
   border: 1px solid #deded8;
